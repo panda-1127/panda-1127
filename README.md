@@ -106,7 +106,7 @@ I'm available for:
 
 ### 📬 Contact Me
 
-[![Discord](https://img.shields.io/badge/Discord-@panda.1127-26A5E4?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1182140999556927501)
+[![Discord](https://img.shields.io/badge/Discord-@lucaschang_1127-26A5E4?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1188815708935704599)
 [![Email](https://img.shields.io/badge/Email-lucaschang1127@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucaschang1127@gmail.com)
 
 ---
