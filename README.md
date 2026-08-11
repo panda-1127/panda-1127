@@ -46,6 +46,10 @@ I focus on creating interfaces that feel like a natural part of the game world r
 
 ## 🎨 UI/UX Expertise
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🖌️ Design & User Experience
 
 - User flows and interaction design
@@ -58,6 +62,10 @@ I focus on creating interfaces that feel like a natural part of the game world r
 - Accessibility and usability
 - Motion design and micro-interactions
 - UX optimization and interface refinement
+
+</td>
+
+<td width="50%" valign="top">
 
 ### 🎮 Game UX
 
@@ -72,6 +80,10 @@ I focus on creating interfaces that feel like a natural part of the game world r
 - Matchmaking and lobby interfaces
 - Scoreboards and results screens
 - Victory and defeat experiences
+
+</td>
+</tr>
+</table>
 
 ---
 
