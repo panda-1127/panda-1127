@@ -77,8 +77,6 @@ I focus on creating interfaces that feel like a natural part of the game world r
 
 ## 🔧 Technical Stack
 
-<div align="center">
-
 ### 🎨 UI/UX & Design
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
