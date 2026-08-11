@@ -2,7 +2,9 @@
 
 # 👋 Hi, there
 
-### 🚀 Smart Contract & Web3 Integration Engineer
+### 🎨 Senior UI/UX Engineer & Game Developer
+
+**Designing immersive interfaces • Building interactive experiences • Bringing game worlds to life**
 
 </div>
 
@@ -10,32 +12,66 @@
 
 ## 💼 About Me
 
-I'm blockchain engineer specializing in smart contract development and web3 integration. My expertise includes:
+I'm a **Senior UI/UX Engineer and Game Developer** with 6+ years of professional experience building polished, interactive, and visually engaging digital products.
 
-- 📜 **Smart Contract Engineering**: Designing and deploying secure, optimized on-chain programs across multiple networks
-- 🔗 **Multi-Chain Development**: Extensive experience with Solana, Ethereum, and all EVM-compatible chains, Tezos, BNB Chain
-- ⚙️ **Blockchain Infrastructure**: Building high-performance blockchain nodes, RPC services, and protocol integrations
-- 🔄 **Cross-Chain Integration**: Seamless integration with major DeFi protocols across different blockchain networks
+I specialize in transforming ideas, Figma designs, and creative concepts into production-ready interfaces and game experiences. My work combines **UI/UX design, frontend engineering, animation, interaction design, and game development** to create products that feel intuitive, responsive, and immersive.
+
+My expertise includes:
+
+- 🎨 **UI/UX Engineering** — Designing intuitive, modern, and visually consistent interfaces for web, desktop, and games
+- 🎮 **Game UI Development** — Building anime-inspired fighting game, RPG, action, and adventure interfaces
+- 🖼️ **Design-to-Code** — Converting Figma and high-fidelity designs into pixel-perfect production interfaces
+- ⚡ **Interactive Experiences** — Creating smooth animations, transitions, micro-interactions, and visual feedback
+- 🕹️ **Game Development** — Developing gameplay interfaces, HUDs, menus, character systems, and interactive game features
+- 🧩 **Design Systems** — Building scalable component systems and reusable UI architectures
+- 📱 **Responsive Design** — Creating adaptive experiences across desktop, tablet, mobile, and different game resolutions
 
 ---
 
-## 🛠️ Blockchain Expertise
+## 🎮 Game Development
 
-### 🌟 Networks & Ecosystems
+### ⚔️ Game UI & Interactive Systems
 
-<div align="center">
+I focus on creating interfaces that feel like a natural part of the game world rather than simply placing traditional web components inside a game.
 
-</div>
+- ⚔️ **Anime Fighting Games** — Character selection, combat HUDs, abilities, health bars, match screens, and victory interfaces
+- 🥊 **Action Games** — Combat interfaces, objectives, missions, equipment, and progression systems
+- 🧙 **RPG Systems** — Character stats, inventory, skills, equipment, quests, shops, and progression
+- 🗺️ **Adventure Games** — Maps, dialogue systems, objectives, mission tracking, and interactive menus
+- 🏆 **Competitive Games** — Scoreboards, match results, rankings, player statistics, and multiplayer interfaces
+- 🎯 **Real-Time HUDs** — Health, stamina, mana, cooldowns, objectives, timers, and combat indicators
+- ✨ **Immersive UI** — Animated transitions, particle effects, dynamic feedback, and stylized visual systems
 
-- ⚡ **Solana** - Advanced proficiency in Solana program development using Rust and Anchor Framework
-- 💎 **Ethereum** - Smart contract development, DeFi protocols, and ERC standard implementations
-- 🔷 **EVM-Compatible Chains** - Full development on Polygon, BSC, Arbitrum, Optimism, Avalanche, Base, and more
+---
 
-### 🔄 Cross-Chain Capabilities
+## 🎨 UI/UX Expertise
 
-- 💼 Multi-chain wallet systems and transaction management
-- 🌉 Cross-chain bridge integrations and asset transfers
-- 🚀 Universal smart contract deployment and management tools
+### 🖌️ Design & User Experience
+
+- User flows and interaction design
+- Wireframes and high-fidelity prototypes
+- Figma-based interface design
+- Responsive and adaptive layouts
+- Design systems and reusable components
+- Typography and visual hierarchy
+- Color systems and spacing systems
+- Accessibility and usability
+- Motion design and micro-interactions
+- UX optimization and interface refinement
+
+### 🎮 Game UX
+
+- Character selection and customization
+- Combat HUD design
+- Inventory and equipment interfaces
+- Skill and ability systems
+- Quest and mission interfaces
+- Dialogue and conversation systems
+- Shop and marketplace interfaces
+- Pause and settings menus
+- Matchmaking and lobby interfaces
+- Scoreboards and results screens
+- Victory and defeat experiences
 
 ---
 
@@ -43,49 +79,128 @@ I'm blockchain engineer specializing in smart contract development and web3 inte
 
 <div align="center">
 
-### 💻 Programming Languages
+### 🎨 UI/UX & Design
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-### ⛓️ Blockchain & Web3
+![Adobe XD](https://img.shields.io/badge/Adobe_XD-FF61F6?style=for-the-badge&logo=adobe-xd&logoColor=white)
 
-![Solana](https://img.shields.io/badge/Solana-14F195?style=for-the-badge&logo=solana&logoColor=black)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Anchor](https://img.shields.io/badge/Anchor-8247E5?style=for-the-badge&logo=anchor&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
-![Foundry](https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logo=foundry&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 
-### 🎯 Development Tools
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+
+### 💻 Frontend Engineering
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+### 🎮 Game Development
+
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+
+### ⚙️ Development & Workflow
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
 ---
 
-**🌐 Blockchain Networks**: 
-- Solana, Ethereum
-- EVM-Compatible: Polygon, BSC, Arbitrum, Optimism, Avalanche, Base
+## 🧠 Core Expertise
 
-**📜 Smart Contract Development**: 
-- **Solana**: Rust, Anchor Framework
-- **Ethereum/EVM**: Solidity, Hardhat, Foundry
+**🎨 UI/UX Engineering**
 
-**💻 Core Languages**: 
-- **Rust** - Solana programs, blockchain infrastructure, high-performance systems
-- **Go** - Blockchain nodes, RPC services, protocol implementations
-- **Solidity** - EVM smart contracts, DeFi protocols
+- Figma, Adobe XD, Photoshop, Illustrator
+- Wireframing and prototyping
+- Interaction design
+- Design systems
+- Responsive UI
+- Accessibility and usability
+- Motion design
+- Micro-interactions
 
-**⚙️ Infrastructure**: 
-- Yellowstone gRPC, Jito, RPC optimization, Node hosting
-- Custom blockchain nodes and infrastructure development
+**🎮 Game Development**
 
-**💎 DeFi Protocols**: 
-- Jupiter, Raydium, Uniswap, PancakeSwap, and other major DeFi protocols
+- Unity and Unreal Engine
+- C# game development
+- Game UI architecture
+- HUD systems
+- Character systems
+- Inventory and equipment systems
+- Quest and progression systems
+- Combat interfaces
+- Multiplayer and competitive UI
+
+**⚛️ Frontend Engineering**
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- HTML5 / CSS3
+- Framer Motion
+- Component-driven architecture
+- Responsive implementation
+- Pixel-perfect Figma implementation
+
+**✨ Interactive Experiences**
+
+- UI animations
+- Page and screen transitions
+- Game-state-driven interfaces
+- Dynamic visual feedback
+- Particle and visual effects
+- Interactive components
+- Immersive animations
+- Real-time UI updates
+
+**🧩 Design Systems**
+
+- Reusable component libraries
+- Design tokens
+- Typography systems
+- Color systems
+- Spacing systems
+- Responsive component patterns
+- Scalable UI architecture
+
+---
+
+## 🚀 What I Build
+
+<div align="center">
+
+| 🎨 UI/UX | 🎮 Games | ⚡ Interactive |
+| :---: | :---: | :---: |
+| SaaS Interfaces | Fighting Games | Animated Web Apps |
+| Dashboards | RPG Experiences | Motion Interfaces |
+| Mobile UI | Action Games | Interactive Landing Pages |
+| Design Systems | Game HUDs | Micro-Interactions |
+| Prototypes | Character Systems | Visual Effects |
+
+</div>
 
 ---
 
@@ -93,26 +208,36 @@ I'm blockchain engineer specializing in smart contract development and web3 inte
 
 I'm available for:
 
-- 📜 **Smart Contract Development**: Custom smart contracts for Solana, Ethereum, and EVM chains
-- 🔍 **Smart Contract Auditing**: Security reviews and optimization
-- ⚙️ **Blockchain Infrastructure**: Node development, RPC services, and protocol integrations
-- 🔗 **Cross-Chain DeFi Integration**: Protocol integration and consulting
-- 💼 **Multi-Chain Solutions**: Wallet systems and infrastructure development
-- 🏢 **Enterprise Solutions**: Private deployment and custom blockchain solutions
+- 🎨 **UI/UX Design & Engineering** — From wireframes and prototypes to production-ready interfaces
+- 🎮 **Game UI Development** — Anime fighting games, RPGs, action games, and interactive experiences
+- 🕹️ **Game Development** — Gameplay interfaces, HUDs, menus, character systems, and game features
+- 🖼️ **Figma-to-Code Development** — Pixel-perfect implementation of high-fidelity designs
+- ⚡ **Interactive Web Experiences** — Highly animated and visually engaging websites and applications
+- 🧩 **Design Systems** — Scalable and reusable component architectures
+- 🚀 **Product Development** — Taking products from concept and prototype through production
+
+---
+
+## 📬 Contact Me
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/Discord-@lucaschang_1127-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1188815708935704599)
+
+[![Email](https://img.shields.io/badge/Email-lucaschang1127@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucaschang1127@gmail.com)
+
+</div>
 
 ---
 
 <div align="center">
 
-### 📬 Contact Me
+<p>
+  <i>🎨 Designing experiences that look beautiful, feel intuitive, and play smoothly.</i>
+</p>
 
-[![Discord](https://img.shields.io/badge/Discord-@lucaschang_1127-26A5E4?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1188815708935704599)
-[![Email](https://img.shields.io/badge/Email-lucaschang1127@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucaschang1127@gmail.com)
-
----
-
-<p align="center">
-  <i>💎 Building secure and efficient blockchain solutions 🚀</i>
+<p>
+  <i>🎮 From Figma concepts to interactive game worlds.</i>
 </p>
 
 </div>
