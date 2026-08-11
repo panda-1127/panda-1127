@@ -46,6 +46,8 @@ I focus on creating interfaces that feel like a natural part of the game world r
 
 ## 🎨 UI/UX Expertise
 
+<div align="center">
+
 <table>
 <tr>
 <td width="50%" valign="top">
